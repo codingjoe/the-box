@@ -4,11 +4,11 @@
 > servers hum with open doors<br>
 > free winds keep houses warm._
 
-The Box is an open-source platform-as-a-service (PaaS) solution that enables developers to deploy, manage, and scale applications in a cloud environment. It provides a user-friendly interface and a variety of tools to manage the application lifecycle, from development to production.
+The Box is an open-source platform-as-a-service (PaaS) that enables developers to deploy, manage, and scale applications in a cloud environment. It provides tools for the application lifecycle, from development to production.
 
 ## Features
 
-- [Easy Deployment](deployment.md): Zero-downtime deployments with one click.
+- [Easy Deployment](deployment.md): Zero-downtime deployments on push to `main`.
 - [Scalability](scaling.md): Automatically scale applications based on demand.
 - [Monitoring](monitoring.md): Keep track of application performance and health.
 - [Environment Management](environment.md): Manage configuration and environment variables effectively.

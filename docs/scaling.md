@@ -48,9 +48,9 @@ services:
 
 Most datacenters will offer VPS or dedicated servers in a variety of sizes and the ability to upgrade an existing server to a larger size. This is known as vertical scaling or scaling up.
 
-This is often the easiest way to scale your application, especially if you are just starting out. Upgrade your server to a larger size and The Box will automatically take advantage of the additional resources.
+For new deployments, start with vertical scaling. Upgrade your server to a larger size and The Box will automatically take advantage of the additional resources.
 
 ### Hyperscale
 
-Congratulations, you made it! Your application is so popular that you need to scale beyond a small number of servers.
+Congratulations, you made it! Your application is so popular that you need a fleet of servers.
 Luckily, you are not locked to any specific cloud provider or technology. Since your entire application is already containerized, you can migrate to a Kubernetes based solution or a managed container service like AWS ECS, Google GKE or Azure AKS.

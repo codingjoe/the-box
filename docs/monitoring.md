@@ -1,6 +1,6 @@
 # Monitoring
 
-Monitoring is a crucial aspect of managing applications deployed on The Box. It allows developers and administrators to keep track of application performance, resource usage, and overall health. The Box provides built-in monitoring tools that offer insights into key metrics, enabling proactive management and troubleshooting.
+Monitoring is an important part of managing applications deployed on The Box. It lets developers and administrators track application performance, resource usage, and health. The Box provides built-in monitoring tools that offer insights into application metrics, enabling proactive management and troubleshooting.
 
 ## Built-in Monitoring Tools
 
