@@ -6,7 +6,7 @@ The Box allows you to start small and scale your applications as they grow in po
 
 The Box defaults to a highly available web server setup with a minimum of two web servers behind a load balancer. This allows your application to handle more traffic and provides redundancy in case one of the web servers goes down.
 
-You can easily add more web servers to your application by simply adding more containers to the `web` service in your `compose.yml` file.
+You can add more web servers to your application by adding more containers to the `web` service in your `compose.yml` file.
 
 ```yaml
 services:
@@ -48,9 +48,9 @@ services:
 
 Most datacenters will offer VPS or dedicated servers in a variety of sizes and the ability to upgrade an existing server to a larger size. This is known as vertical scaling or scaling up.
 
-This will probably be the easiest way to scale your application, especially if you are just starting out. Simply upgrade your server to a larger size and The Box will automatically take advantage of the additional resources.
+For new deployments, start with vertical scaling. Upgrade your server to a larger size and The Box will automatically take advantage of the additional resources.
 
 ### Hyperscale
 
-Congratulations, you made it! Your application is so popular that you need to scale beyond a few servers.
-Luckily, you are not locked to any specific cloud provider or technology. Since your entire application is already containerized, you can easily migrate to a Kubernetes based solution or a managed container service like AWS ECS, Google GKE or Azure AKS.
+Congratulations, you made it! Your application is so popular that you need a fleet of servers.
+Luckily, you are not locked to any specific cloud provider or technology. Since your entire application is already containerized, you can migrate to a Kubernetes based solution or a managed container service like AWS ECS, Google GKE or Azure AKS.

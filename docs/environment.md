@@ -1,6 +1,6 @@
 # Environment
 
-[12-factor] apps are designed to be portable and resilient by strictly separating configuration from code. This approach allows applications to adapt seamlessly across different environments, such as development, staging, and production.
+[12-factor] apps are designed to be portable and resilient by strictly separating configuration from code. This separation lets an application run in development, staging, and production without code changes.
 
 Your environment variables are stored on GitHub in your repository.
 
