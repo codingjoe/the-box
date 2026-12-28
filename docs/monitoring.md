@@ -1,6 +1,6 @@
 # Monitoring
 
-Monitoring is a crucial aspect of managing applications deployed on The Box. It allows developers and administrators to keep track of application performance, resource usage, and overall health. The Box provides built-in monitoring tools that offer insights into various metrics, enabling proactive management and troubleshooting.
+Monitoring is a crucial aspect of managing applications deployed on The Box. It allows developers and administrators to keep track of application performance, resource usage, and overall health. The Box provides built-in monitoring tools that offer insights into key metrics, enabling proactive management and troubleshooting.
 
 ## Built-in Monitoring Tools
 
@@ -42,7 +42,7 @@ Set the label `autoheal.monitor.enable=false` to exclude a container, or `autohe
 Set the label `autoheal.stop.timeout` to change the seconds autoheal waits for a container to stop.
 
 Containers without a healthcheck are never restarted.
-Traffic facing services need one for the rollout anyway, see [Deployment](deployment.md).
+Traffic facing services need one for the rollout, see [Deployment](deployment.md).
 The deploy action pauses automatic recovery during a rollout.
 
 ## Application Monitoring
